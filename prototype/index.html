@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AudioNirvana — UI prototype</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="views.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="nav-btns">
+        <button class="icon-btn round" id="btnBack" data-action="nav-back" title="Back" aria-label="Back">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button class="icon-btn round" id="btnFwd" data-action="nav-forward" title="Forward" aria-label="Forward">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="search-wrap" id="searchWrap">
+        <span class="search-ic" aria-hidden="true">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg>
+        </span>
+        <input id="searchInput" type="text" placeholder="Search folders, presets, files…" autocomplete="off" spellcheck="false" aria-label="Search">
+        <kbd class="search-kbd">Ctrl K</kbd>
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+
+      <div class="top-right">
+        <div class="env-pills" aria-label="Environment status">
+          <button class="env-pill" data-action="go" data-view="settings" title="System FFmpeg found on PATH"><span class="dot"></span>FFmpeg</button>
+          <button class="env-pill" data-action="go" data-view="settings" title="Bundled FDK-AAC available"><span class="dot"></span>FDK-AAC</button>
+          <button class="env-pill" data-action="go" data-view="settings" title="Python and packages ready"><span class="dot"></span>Python</button>
+        </div>
+        <span class="top-job" id="topJob"></span>
+        <button class="avatar" data-action="go" data-view="settings" title="Settings" aria-label="Settings">AN</button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Primary"></aside>
+      <main class="main" id="main" tabindex="-1"></main>
+      <aside class="queue" id="queue" aria-label="Queue"></aside>
+    </div>
+
+    <footer class="dock" id="dock" aria-label="Now converting"></footer>
+  </div>
+
+  <div id="toasts" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+
+  <script src="data.js"></script>
+  <script src="core.js"></script>
+  <script src="views.js"></script>
+  <script src="pages.js"></script>
+  <script src="actions.js"></script>
+</body>
+</html>

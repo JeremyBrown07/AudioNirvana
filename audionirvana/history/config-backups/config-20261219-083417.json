@@ -1,0 +1,65 @@
+{
+  "C:\\Users\\Public\\Music\\Telegram Music\\Guide": {
+    "output_mode": "2",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "hierarchy_mode": "2",
+    "encoder": "3",
+    "show_window": false,
+    "max_workers": 8
+  },
+  "C:\\Users\\Public\\Music\\Telegram Music\\Abhimaan": {
+    "output_mode": "1",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "hierarchy_mode": "2",
+    "encoder": "1",
+    "show_window": false,
+    "max_workers": 8
+  },
+  "C:\\Users\\Public\\Downloads\\Telegram\\Amazon 2026-07-26\\Test": {
+    "output_mode": "2",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "hierarchy_mode": "1",
+    "encoder": "1",
+    "show_window": false,
+    "max_workers": 8
+  },
+  "C:\\Users\\brownyd\\Documents\\Test flac": {
+    "_last_used": "Default",
+    "presets": {
+      "Default": {
+        "output_mode": "4",
+        "output_path": "",
+        "copy_meta": true,
+        "copy_lyrics": true,
+        "encoder": "1",
+        "bitrate": "576k",
+        "show_window": false,
+        "max_workers": 4,
+        "vbr_mode": "5"
+      }
+    }
+  },
+  "C:\\Users\\Public\\Downloads\\Telegram": {
+    "_last_used": "AAC 576k",
+    "presets": {
+      "AAC 576k": {
+        "output_mode": "2",
+        "output_path": "",
+        "copy_meta": true,
+        "copy_lyrics": true,
+        "encoder": "1",
+        "bitrate": "576k",
+        "show_window": false,
+        "max_workers": 8,
+        "vbr_mode": "5",
+        "artwork_max_dimension": 1400
+      }
+    }
+  }
+}

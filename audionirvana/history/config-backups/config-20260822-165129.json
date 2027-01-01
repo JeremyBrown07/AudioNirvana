@@ -1,0 +1,69 @@
+{
+  "C:\\Users\\Public\\Music\\Telegram Music\\Guide": {
+    "output_mode": "2",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "hierarchy_mode": "2",
+    "encoder": "3",
+    "show_window": false,
+    "max_workers": 8
+  },
+  "C:\\Users\\Public\\Music\\Telegram Music\\Abhimaan": {
+    "output_mode": "1",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "hierarchy_mode": "2",
+    "encoder": "1",
+    "show_window": false,
+    "max_workers": 8
+  },
+  "C:\\Users\\Public\\Downloads\\Telegram\\Amazon 2026-07-26\\Test": {
+    "output_mode": "2",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "hierarchy_mode": "1",
+    "encoder": "1",
+    "show_window": false,
+    "max_workers": 8
+  },
+  "C:\\Users\\brownyd\\Documents\\Test flac": {
+    "output_mode": "4",
+    "output_path": "",
+    "copy_meta": true,
+    "copy_lyrics": true,
+    "encoder": "1",
+    "bitrate": "576k",
+    "show_window": false,
+    "max_workers": 4
+  },
+  "C:\\Users\\brownyd\\AppData\\Local\\Temp\\an-sandbox": {
+    "_last_used": "T2",
+    "presets": {
+      "T1": {
+        "output_mode": "4",
+        "output_path": "",
+        "copy_meta": true,
+        "copy_lyrics": true,
+        "encoder": "2",
+        "bitrate": "576k",
+        "show_window": false,
+        "max_workers": 8,
+        "vbr_mode": "5"
+      },
+      "T2": {
+        "output_mode": "4",
+        "output_path": "",
+        "copy_meta": true,
+        "copy_lyrics": true,
+        "encoder": "3",
+        "vbr_mode": "5",
+        "show_window": false,
+        "max_workers": 8,
+        "bitrate": "576k"
+      }
+    }
+  }
+}

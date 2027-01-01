@@ -1,0 +1,5 @@
+2026-09-17 22:28:06,895 INFO Converting C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\Two.flac -> C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\AudioNirvana\Two.m4a
+2026-09-17 22:28:06,912 INFO Converting C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\One.flac -> C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\AudioNirvana\One.m4a
+2026-09-17 22:28:07,240 INFO Copied metadata C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\Two.flac -> C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\AudioNirvana\Two.m4a artwork=False
+2026-09-17 22:28:07,414 INFO Copied metadata C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\One.flac -> C:\Users\brownyd\AppData\Local\Temp\opencode\smoke\src\AudioNirvana\One.m4a artwork=False
+2026-09-17 22:28:07,603 INFO File export complete. converted=2 meta=2 lyrics=0 failed=0

@@ -1,0 +1,14 @@
+# Tag Rules — remove or replace text in metadata values before writing to M4A
+#
+# Remove:    Field: ["string to remove"]
+# Replace:   Field: ["search", "replacement"]
+# Drop tag:  Field: []
+#
+# Examples:
+# Album: ["(Original Motion Picture Soundtrack)"]
+# Artist: ["feat.", "ft."]
+# Title: ["(Remastered)"]
+# Comment: []          # drop the Comment tag entirely
+
+Album: ["(Original Motion Picture Soundtrack)"]
+Comment: []
